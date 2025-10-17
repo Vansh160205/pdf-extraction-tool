@@ -1,0 +1,64 @@
+--- General ---
+
+Ignore OS-specific files
+
+.DS_Store
+Thumbs.db
+
+Ignore IDE and editor folders
+
+.idea/
+.vscode/
+*.swp
+
+--- Python & FastAPI (Backend) ---
+
+Ignore the Python virtual environment folder
+
+backend/venv/
+
+Ignore Python bytecode and cache
+
+pycache/
+*.py[cod]
+*$py.class
+
+Ignore the environment file (contains sensitive API keys)
+
+.env
+backend/.env
+
+Ignore testing and coverage reports
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+--- Node.js & React (Frontend) ---
+
+Ignore the massive node_modules folder
+
+frontend/node_modules/
+
+Ignore the build output folder
+
+frontend/build/
+
+Ignore log files
+
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+Ignore local environment variables for the frontend
+
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+--- Project Specific ---
+
+Ignore the generated output files
+
+/examples/output/
